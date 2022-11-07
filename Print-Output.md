@@ -1,1 +1,0 @@
- After defining and storing all songs in the list as an array, all 11 songs that I've defined are printed and is displayed in the output. I'ved used the for loop that allows to iterate the array list and display each songs.
